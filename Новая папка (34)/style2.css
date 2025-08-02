@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    padding: 400px 0px;
+    text-align: center;
+    background-image: url(./Rectangle\ 18.png);
+}
+.container > .box > .fff{
+    width: 362px;
+height: 50px;
+top: 388px;
+left: 369px;
+border-width: 1px;
+border-radius: 9px;
+}
+.container > .ddd{
+    width: 749px;
+height: 81px;
+top: 456px;
+left: 369px;
+border-width: 1px;
+border-radius: 9px;
+}
+.container > .box > button{
+    background: #ff130f;
+   background: linear-gradient(90deg,rgba(255, 19, 15, 1) 0%, rgba(9, 9, 121, 1) 84%, rgba(61, 17, 240, 1) 100%);
+   width: 169px;
+height: 33px;
+top: 586.53px;
+left: 655.06px;
+border-radius: 25px;
+color: white;
+}
